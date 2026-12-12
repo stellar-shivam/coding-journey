@@ -1,12 +1,12 @@
 ﻿# Coding Journey (C, C++, OpenGL/SDL2 & AutoHotkey)
 
-Curated, verified-working source code from early C/C++ experiments through OpenGL/SDL2 3D & raytracing projects.
+Curated, verified-working source code from C/C++ fundamentals through OpenGL/SDL2 3D & raytracing projects.
 
 ## Structure
 - `ahk/` — AutoHotkey input & touchpad scripts
 - `c/hello-c/` — First C program
-- `cpp/early/` — Early C++ exercises (`hello-world`, `3d-progression`, `vector-optimization`)
-- `cpp/later/` — Intermediate C++ & OpenGL shaders (`array-3d`, `learning-shaders`)
+- `cpp/fundamentals/` — C++ basics & optimization (`hello-world`, `vector-optimization`, `array-3d`)
+- `cpp/opengl-learning/` — Graphics & shader learning (`3d-progression`, `learning-shaders`)
 - `cpp/projects/` — 3D & voxel engines:
   - `actual-3d/` (v1, v2)
   - `minecraft-raytraced/` (v1, v2, v4)

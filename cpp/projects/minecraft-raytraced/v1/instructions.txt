@@ -1,0 +1,3 @@
+c++ compiler - mingw / msvc install
+code editor install
+sdl2 link

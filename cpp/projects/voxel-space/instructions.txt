@@ -1,0 +1,4 @@
+c++ compiler - mingw / msvc install
+code editor install - visual studio
+sdl2, image link
+glew, glm link

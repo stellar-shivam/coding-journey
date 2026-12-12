@@ -1,0 +1,10 @@
+﻿*.exe
+*.dll
+*.lib
+*.pdb
+*.out
+*.o
+*.obj
+.vs/
+build/
+builds/
